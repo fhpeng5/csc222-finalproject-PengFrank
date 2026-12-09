@@ -7,7 +7,14 @@ public class Drink extends MenuItem {
 
     // Full Drink constructor.
     // Use super(item, price) to call the parent constructor.
+    public Drink(String item, double price, String size, int calories, boolean isCarbonated, boolean isAlcoholic) {
+        super(item, price);
 
+        this.size = size;
+        this.calories = calories;
+        this.isCarbonated = isCarbonated;
+        this.isAlcoholic = isAlcoholic;
+    }// ends our Drink constructor
 
     // Getters
 

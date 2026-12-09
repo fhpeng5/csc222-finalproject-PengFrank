@@ -6,7 +6,13 @@ public class Pizza extends MenuItem {
 
     // Full Pizza constructor.
     // Use super(item, price) to call the parent constructor.
+    public Pizza(String item, double price, String size, String toppings, String crust) {
+        super(item, price);
 
+        this.size = size;
+        this.toppings = toppings;
+        this.crust = crust;
+    }// ends our Pizza constructor
 
     // Getters
 

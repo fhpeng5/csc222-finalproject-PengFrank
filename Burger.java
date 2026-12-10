@@ -1,3 +1,5 @@
+import org.w3c.dom.ls.LSOutput;
+
 public class Burger extends MenuItem{
     // Burger-specific fields. These fields are private.
     private String size;
@@ -41,5 +43,13 @@ public class Burger extends MenuItem{
     }//ends our setToppings
 
     // Override toString()
-
+    @Override
+    public void toString() {
+        System.out.println("Type: Burger");
+        System.out.println("Item: " + getItem());
+        System.out.println("Price: $" + getPrice());
+        System.out.println("Size: " + size);
+        System.out.println("Bun: " + bun);
+        System.out.println("Toppings: " + toppings);
+    }//ends our toString
 }

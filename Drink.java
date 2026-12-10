@@ -51,5 +51,14 @@ public class Drink extends MenuItem {
     }//ends our setIsAlcoholic
 
     // Override toString()
-
+    @Override
+    public void toString() {
+        System.out.println("Type: Drink");
+        System.out.println("Item: " + getItem());
+        System.out.println("Price: $" + getPrice());
+        System.out.println("Size: " + size);
+        System.out.println("Calories: " + calories);
+        System.out.println("Carbonated (true/false): " + isCarbonated);
+        System.out.println("Alcoholic (true/false): " + isAlcoholic);
+    }//ends our toString
 }

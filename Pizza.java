@@ -41,5 +41,13 @@ public class Pizza extends MenuItem {
     }//ends our setCrust
 
     // Override toString()
-
+    @Override
+    public void toString() {
+        System.out.println("Type: Pizza");
+        System.out.println("Item: " + getItem());
+        System.out.println("Price: $" + getPrice());
+        System.out.println("Size: " + size);
+        System.out.println("Toppings: " + toppings);
+        System.out.println("Crust: " + crust);
+    }//ends our toString
 }

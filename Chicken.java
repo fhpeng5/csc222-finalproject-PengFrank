@@ -31,5 +31,12 @@ public class Chicken extends MenuItem {
     }//ends our setPieces
 
     // Override toString()
-
+    @Override
+    public void toString() {
+        System.out.println("Type: Chicken");
+        System.out.println("Item: " + getItem());
+        System.out.println("Price: $" + getPrice());
+        System.out.println("Crust type: " + crustType);
+        System.out.println("Pieces: " + pieces);
+    }//ends our toString
 }

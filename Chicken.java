@@ -13,10 +13,22 @@ public class Chicken extends MenuItem {
     }// ends our Chicken constructor
 
     // Getters
+    public String getCrustType() {
+        return crustType;
+    }//ends out getCrustType
 
+    public int getPieces() {
+        return pieces;
+    }//ends our getPieces
 
     // Setters
+    public void setCrustType(String crustType) {
+        this.crustType = crustType;
+    }//ends our setCrustType
 
+    public void setPieces(int pieces) {
+        this.pieces = pieces;
+    }//ends our setPieces
 
     // Override toString()
 

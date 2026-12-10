@@ -17,10 +17,38 @@ public class Drink extends MenuItem {
     }// ends our Drink constructor
 
     // Getters
+    public String getSize() {
+        return size;
+    }//ends our getSize
 
+    public int getCalories() {
+        return calories;
+    }//ends our getCalories
+
+    public boolean getIsCarbonated() {
+        return isCarbonated;
+    }//ends our getIsCarbonated
+
+    public boolean getIsAlcoholic() {
+        return isAlcoholic;
+    }//ends our getIsAlcoholic
 
     // Setters
+    public void setSize(String size) {
+        this.size = size;
+    }//ends our setSize
 
+    public void setCalories(int calories) {
+        this.calories = calories;
+    }//ends our setCalories
+
+    public void setIsCarbonated(boolean isCarbonated) {
+        this.isCarbonated = isCarbonated;
+    }//ends our setIsCarbonated
+
+    public void setIsAlcoholic(boolean isAlcoholic) {
+        this.isAlcoholic = isAlcoholic;
+    }//ends our setIsAlcoholic
 
     // Override toString()
 

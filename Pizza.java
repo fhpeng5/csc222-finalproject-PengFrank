@@ -15,10 +15,30 @@ public class Pizza extends MenuItem {
     }// ends our Pizza constructor
 
     // Getters
+    public String getSize() {
+        return size;
+    }//ends our getSize
 
+    public String getToppings() {
+        return toppings;
+    }//ends our getToppings
+
+    public String getCrust() {
+        return crust;
+    }//ends our getCrust
 
     // Setters
+    public void setSize(String size) {
+        this.size = size;
+    }//ends our setSize
 
+    public void setToppings(String toppings) {
+        this.toppings = toppings;
+    }//ends our setToppings
+
+    public void setCrust(String crust) {
+        this.crust = crust;
+    }//ends our setCrust
 
     // Override toString()
 
